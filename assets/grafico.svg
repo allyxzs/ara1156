@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 520" role="img" aria-label="Question urgency by priority">
+<rect width="880" height="520" fill="#04181c"/><text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#e6fbf7">ARA 1156 — Urgency by priority (1-5)</text>
+<text x="40" y="98" font-family="monospace" font-size="16" fill="#c9f2ec">#1 safety · 20m</text><rect x="300" y="76" width="440.0" height="32" rx="9" fill="#fb7185"/><text x="752.0" y="98" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">5/5</text>
+<text x="40" y="150" font-family="monospace" font-size="16" fill="#c9f2ec">#2 emotions · 54m</text><rect x="300" y="128" width="440.0" height="32" rx="9" fill="#facc15"/><text x="752.0" y="150" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">5/5</text>
+<text x="40" y="202" font-family="monospace" font-size="16" fill="#c9f2ec">#3 sleep · 8m</text><rect x="300" y="180" width="352.0" height="32" rx="9" fill="#2dd4bf"/><text x="664.0" y="202" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">4/5</text>
+<text x="40" y="254" font-family="monospace" font-size="16" fill="#c9f2ec">#4 emotions · 168m</text><rect x="300" y="232" width="352.0" height="32" rx="9" fill="#facc15"/><text x="664.0" y="254" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">4/5</text>
+<text x="40" y="306" font-family="monospace" font-size="16" fill="#c9f2ec">#5 school · 96m</text><rect x="300" y="284" width="264.0" height="32" rx="9" fill="#38bdf8"/><text x="576.0" y="306" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">3/5</text>
+<text x="40" y="358" font-family="monospace" font-size="16" fill="#c9f2ec">#6 food · 30m</text><rect x="300" y="336" width="176.0" height="32" rx="9" fill="#22d3ee"/><text x="488.0" y="358" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">2/5</text>
+<text x="40" y="410" font-family="monospace" font-size="16" fill="#c9f2ec">#7 play · 84m</text><rect x="300" y="388" width="88.0" height="32" rx="9" fill="#5eead4"/><text x="400.0" y="410" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">1/5</text>
+<path d="M0 470 Q 110 430 220 470 T 440 470 T 660 470 T 880 470 V520 H0 Z" fill="#0e7490" opacity=".55"/>
+<path d="M0 495 Q 110 460 220 495 T 440 495 T 660 495 T 880 495 V520 H0 Z" fill="#2dd4bf" opacity=".4"/>
+</svg>
