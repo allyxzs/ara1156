@@ -1,0 +1,11 @@
+{
+  "perguntas": [
+    {"idade_meses": 8, "tema": "sleep", "urgencia": 4},
+    {"idade_meses": 30, "tema": "food", "urgencia": 2},
+    {"idade_meses": 54, "tema": "emotions", "urgencia": 5},
+    {"idade_meses": 96, "tema": "school", "urgencia": 3},
+    {"idade_meses": 168, "tema": "emotions", "urgencia": 4},
+    {"idade_meses": 20, "tema": "safety", "urgencia": 5},
+    {"idade_meses": 84, "tema": "play", "urgencia": 1}
+  ]
+}
